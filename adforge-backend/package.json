@@ -1,0 +1,6 @@
+{
+  "name": "adforge-backend",
+  "version": "1.0.0",
+  "description": "Backend proxy for AdForge AI",
+  "main": "index.js"
+}
